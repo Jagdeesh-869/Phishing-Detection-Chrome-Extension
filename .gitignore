@@ -1,0 +1,16 @@
+# Python System Files
+__pycache__/
+*.py[cod]
+
+# Virtual Environment (NEVER upload this)
+.venv/
+venv/
+env/
+
+# Large Datasets (Too big for GitHub)
+dataset/
+*.csv
+*.pkl
+
+# VS Code Settings
+.vscode/

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing Detector for Gmail",
+  "version": "2.0",
+  "description": "Shows a warning on Gmail rows when hovering.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["*://mail.google.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

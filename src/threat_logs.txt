@@ -1,0 +1,9 @@
+[2026-01-31 11:39:01] STATUS: DANGEROUS | LINK: https://secure.eicar.org/eicar.com.txt | REASON: Flagged by 7 vendors
+[2026-01-31 11:39:13] STATUS: WARNING | LINK: https://ibm-devday-platform.bemyapp.com/#/event | REASON: AI detected suspicious keywords in URL (Layer 3)
+[2026-01-31 11:39:34] STATUS: WARNING | LINK: https://unstop.com/hackathons/gameathon-society-for-electronic-transactions-and-security-1627928 | REASON: AI detected suspicious keywords in URL (Layer 3)
+[2026-01-31 11:41:52] STATUS: WARNING | LINK: https://mail.google.com/mail/u/1?ui=2&ik=febf8bcf46&attid=0.1&permmsgid=msg-f:1855366242692375938&th=19bf95c47fee2582&view=att&disp=safe&realattid=ii_19bf95bf6e19cffe6f21&zw | REASON: AI detected suspicious keywords in URL (Layer 3)
+[2026-01-31 11:42:03] STATUS: WARNING | LINK: https://go.cloudplatformonline.com/ODA4LUdKVy0zMTQAAAGfVDiHeu3LLRWL2o5AWZByv0pI71wg3iMeQ_f9K08PwQXryQ9NaCG-D-kbxicPo2LCZg5KuQM= | REASON: AI detected suspicious keywords in URL (Layer 3)
+[2026-01-31 11:42:04] STATUS: WARNING | LINK: https://go.cloudplatformonline.com/ODA4LUdKVy0zMTQAAAGfVDiHeu3LLRWL2o5AWZByv0pI71wg3iMeQ_f9K08PwQXryQ9NaCG-D-kbxicPo2LCZg5KuQM= | REASON: AI detected suspicious keywords in URL (Layer 3)
+[2026-01-31 11:48:24] STATUS: SUSPICIOUS | LINK: https://bit.ly/4bugoUS | REASON: Tunneling Service Detected (Layer 1)
+[2026-01-31 11:48:37] STATUS: SUSPICIOUS | LINK: https://bit.ly/4bugoUS | REASON: Tunneling Service Detected (Layer 1)
+[2026-01-31 11:48:46] STATUS: SUSPICIOUS | LINK: https://bit.ly/4bugoUS | REASON: Tunneling Service Detected (Layer 1)

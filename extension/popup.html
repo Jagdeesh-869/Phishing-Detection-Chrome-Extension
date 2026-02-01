@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 300px; padding: 10px; font-family: sans-serif; }
+    textarea { width: 100%; height: 100px; margin-bottom: 10px; }
+    button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; cursor: pointer; }
+    button:hover { background: #0056b3; }
+    #result { margin-top: 10px; font-weight: bold; text-align: center; }
+  </style>
+</head>
+<body>
+  <h3> Phishing Check</h3>
+  <textarea id="emailText" placeholder="Paste email content here..."></textarea>
+  <button id="checkBtn">Check Email</button>
+  <div id="result"></div>
+
+  <script>
+    document.getElementById("checkBtn").addEventListener("click", async () => {
+      const text = document.getElementById("emailText").value;
+      const resultDiv = document.getElementById("result");
+
+      if(!text) {
+        resultDiv.innerText = "Please paste some text.";
+        return;
+      }
+
+      resultDiv.innerText = "Scanning...";
+
+      try {
+        const response = await fetch("http://127.0.0.1:5000/predict", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ text: text })
+        });
+        const data = await response.json();
+        resultDiv.innerText = "Result: " + data.prediction;
+        resultDiv.style.color = data.prediction === "Phishing" ? "red" : "green";
+      } catch (error) {
+        resultDiv.innerText = "Error: Is the API running?";
+        resultDiv.style.color = "orange";
+      }
+    });
+  </script>
+</body>
+</html>
